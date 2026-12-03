@@ -1,0 +1,9 @@
+# Ficheros de trabajo locales (automatización del navegador, caché)
+.playwright-mcp/
+__pycache__/
+*.pyc
+# Power BI Desktop: configuración local y caché
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# Plantilla original del enunciado
+Caso_Practico_Medallion_Polyglot_v3.ipynb

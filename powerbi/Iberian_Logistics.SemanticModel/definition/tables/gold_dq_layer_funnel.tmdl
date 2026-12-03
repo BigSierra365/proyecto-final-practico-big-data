@@ -1,0 +1,42 @@
+table gold_dq_layer_funnel
+	lineageTag: f375f0a1-fd7e-4121-b885-49518b66c671
+
+	measure Registros = SUM(gold_dq_layer_funnel[records])
+		formatString: #,0
+		lineageTag: 1b387dd5-2917-44c9-b047-1e72d28a2d5e
+
+	column entity
+		dataType: string
+		lineageTag: 3aa4095d-c133-426d-a089-8246348a95d1
+		summarizeBy: none
+		sourceColumn: entity
+
+	column stage
+		dataType: string
+		lineageTag: 0402dbbf-5395-427b-baf6-5af40501ff6d
+		summarizeBy: none
+		sourceColumn: stage
+
+	column stage_order
+		dataType: int64
+		lineageTag: 0b8d06f2-56cf-4dfd-a8c0-4a0c6694d8eb
+		summarizeBy: none
+		sourceColumn: stage_order
+
+	column records
+		dataType: int64
+		lineageTag: 325ba5e2-e4db-4b0e-89c2-a264f3cc74cf
+		summarizeBy: none
+		sourceColumn: records
+
+	partition gold_dq_layer_funnel = m
+		mode: import
+		source =
+				let
+				    Datos = Json.Document(Binary.Decompress(Binary.FromText("fc49C8IwEIDhv3LcpHAE08Z+rOLi6lo6hOQshZjItUXw14uDQyp1f3h5uw7dMs3pzjIhoVZwkhRfDDuxzz2SJl03PeWqUHDlIdgJPIOzYfTWIxWkjVnTUsGZ/fIIo7M+IZWky8MaGQWXOPMgnxAI31g4utEGJPP1SfzmYtPmZOuvqtvM/c5VJhd/z46F7vs3", BinaryEncoding.Base64), Compression.Deflate)),
+				    #"Tabla0" = Table.FromRows(Datos, {"entity", "stage", "stage_order", "records"}),
+				    Tipos = Table.TransformColumnTypes(#"Tabla0", {{"entity", type text}, {"stage", type text}, {"stage_order", Int64.Type}, {"records", Int64.Type}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
