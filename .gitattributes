@@ -1,0 +1,3 @@
+# CSV exportados de Fabric: se guardan byte a byte para que su SHA-256 coincida con el del notebook 02
+powerbi/export_fabric/*.csv -text
+*.pbix binary
