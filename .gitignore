@@ -7,3 +7,8 @@ __pycache__/
 **/.pbi/cache.abf
 # Plantilla original del enunciado
 Caso_Practico_Medallion_Polyglot_v3.ipynb
+PLAN_CUMPLIMIENTO.md
+# Fuente del .pbix (PBIP + datos locales): no forma parte de la entrega
+_fuente_powerbi/
+# Revisiones simuladas del profesor
+.review/

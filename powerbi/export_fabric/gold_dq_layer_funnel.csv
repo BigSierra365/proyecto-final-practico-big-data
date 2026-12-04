@@ -1,0 +1,9 @@
+entity,stage,stage_order,records
+Clientes,1. Bronze (raw),1,178
+Clientes,2. Reglas de calidad,2,144
+Clientes,3. Deduplicado,3,130
+Clientes,4. Integridad referencial,4,130
+Pedidos,1. Bronze (raw),1,890
+Pedidos,2. Reglas de calidad,2,679
+Pedidos,3. Deduplicado,3,649
+Pedidos,4. Integridad referencial,4,521

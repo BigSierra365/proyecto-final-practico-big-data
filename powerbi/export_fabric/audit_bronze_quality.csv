@@ -1,0 +1,28 @@
+entity,check_name,action,records
+Clientes,C00 · Total filas Bronze,Total,178
+Clientes,C01 · Registros JSON corruptos,Descartado,2
+Clientes,C02 · customer_id nulo o vacío,Descartado,8
+Clientes,"C03 · Edad nula o fuera de [18,100]",Descartado,24
+Clientes,C04 · Duplicados exactos,Descartado,18
+Clientes,C05 · Duplicados de clave normalizada,Descartado,18
+Clientes,C06 · Clave con espacios o minúsculas,Corregido,13
+Clientes,C07 · Email inválido (se guarda null),Corregido,17
+Clientes,C08 · Segmento nulo o fuera de catálogo,Corregido,19
+Clientes,C09 · Ciudad con formato no canónico,Corregido,24
+Clientes,C10 · Fecha de alta en formato no ISO,Corregido,19
+Pedidos,P00 · Total filas Bronze,Total,890
+Pedidos,P01 · Registros JSON corruptos,Descartado,1
+Pedidos,P02 · customer_id nulo o vacío,Descartado,54
+Pedidos,P03 · Cantidad <= 0,Descartado,75
+Pedidos,P04 · Precio <= 0 o > 5.000 €,Descartado,43
+Pedidos,P05 · Coste de envío nulo o negativo,Descartado,60
+Pedidos,P06 · Plazo prometido nulo,Descartado,40
+Pedidos,P07 · Fecha imposible o ilegible,Descartado,22
+Pedidos,P08 · Duplicados exactos,Descartado,53
+Pedidos,P09 · Duplicados de clave normalizada,Descartado,89
+Pedidos,P10 · Cliente inexistente (huérfano),Descartado,46
+Pedidos,P11 · Clave con espacios o minúsculas,Corregido,70
+Pedidos,P12 · Días reales nulos (se imputan),Corregido,27
+Pedidos,P13 · Fecha de pedido en formato no ISO,Corregido,111
+Pedidos,P14 · Categoría u operador no canónico,Corregido,233
+Pedidos,P15 · Estado de entrega no canónico,Corregido,432
